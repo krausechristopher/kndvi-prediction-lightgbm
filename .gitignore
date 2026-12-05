@@ -1,0 +1,9 @@
+# data and results (never commit)
+*.npz
+
+# local environments, caches and build output
+.venv/
+__pycache__/
+*.out
+docs/
+/.projectile-cache.eld
